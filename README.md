@@ -16,7 +16,7 @@ The **C/H/O/F/Al** ReaxFF parameterization targets reactive molecular dynamics (
 - Multi-element interactions across **C**, **H**, **F**, **Al**, and **O**.
 
 ---
-
+<!--
 ## Repository Contents
 
 Update the filenames below to match the files in this repository:
@@ -27,7 +27,7 @@ Update the filenames below to match the files in this repository:
 - `LICENSE` — `[Specify repository license, e.g., MIT, BSD-3-Clause, or CC BY 4.0]`
 
 ---
-
+-->
 ## Usage
 
 ### LAMMPS (`pair_style reaxff`)
